@@ -1,0 +1,6 @@
+.git
+**/.DS_Store
+infra
+wp-content
+images/**/README*
+*.log

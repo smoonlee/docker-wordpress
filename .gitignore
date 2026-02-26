@@ -1,0 +1,29 @@
+# Environment files (store secrets elsewhere)
+.env
+.env.*
+!.env.example
+
+# WordPress content (track themes/plugins; ignore generated content)
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/backups*/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Terraform / infra outputs (if added later)
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.*
+
+# Misc
+*.tmp
